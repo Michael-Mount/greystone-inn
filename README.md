@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Greystone Inn Web App
 
-## Getting Started
+Internal company repository for the Greystone Inn website rebuild. This project is a modern marketing-focused hotel web app built with **Next.js**, **JavaScript**, **Tailwind CSS**, and **GSAP**, with media assets served through **Cloudinary** for improved performance and image optimization.
 
-First, run the development server:
+## Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This application is intended to provide a more flexible, visually polished, and performance-conscious front-end experience than a traditional hotel CMS build. The site is structured to support multiple property pages, reusable content sections, responsive layouts, and animation-driven storytelling while keeping the codebase maintainable for internal development.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The current stack was chosen to support:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- fast page loads
+- reusable component-based development
+- easier long-term scalability
+- stronger SEO foundations
+- smoother UI interactions and motion
+- optimized media delivery
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- **Next.js** – application framework
+- **JavaScript** – core development language
+- **Tailwind CSS** – utility-first styling
+- **GSAP** – animation and motion effects
+- **Cloudinary** – hosted image delivery and optimization
 
-To learn more about Next.js, take a look at the following resources:
+## Image Handling
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Site imagery is hosted externally through **Cloudinary** rather than stored directly in the app for better performance and media management. This allows the site to:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- reduce local asset bloat
+- serve optimized image formats
+- improve delivery speed
+- better support responsive image usage
+- keep high-quality visual assets manageable across the site
 
-## Deploy on Vercel
+Static assets that are truly local to the project, such as favicons, logos, or lightweight brand marks, may still be stored in the app where appropriate.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Goals
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Create a modern hotel website experience for Greystone Inn
+- Maintain strong visual presentation across desktop and mobile
+- Improve perceived performance and asset delivery
+- Support SEO-friendly page structure and metadata
+- Build reusable sections for future hotel/property development
+- Keep the codebase clean and approachable for internal team use
+
+## Development Notes
+
+This repo is intended for **internal company use only**. It serves as the working codebase for the Greystone Inn web experience and may also inform future hospitality web app builds.
+
+When contributing, aim to keep:
+
+- components reusable
+- styles consistent with Tailwind conventions
+- animations purposeful and performant
+- content structure SEO-conscious
+- media usage optimized through Cloudinary
+
+## Features / Focus Areas
+
+- multi-page hotel website architecture
+- responsive layouts
+- reusable content components
+- SEO metadata support
+- animation enhancements with GSAP
+- Cloudinary-hosted image optimization
+- scalable structure for future enhancements
+
+## Internal Use
+
+This repository is not intended as a public starter or open-source framework. It is an internal project maintained for company development workflows, iteration, and deployment planning.
