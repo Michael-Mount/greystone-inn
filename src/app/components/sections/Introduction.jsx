@@ -37,11 +37,15 @@ export default function Introduction({ title, content }) {
 
   return (
     <section
+      aria-labelledby="intro-heading"
       ref={containerRef}
       className="flex flex-col items-center gap-4 px-5 pt-12 sm:px-8 sm:pt-40"
     >
       <div className="intro-animate max-w-xl text-center text-[#004051]">
-        <h1 className="mt-3 text-2xl font-serif leading-tight sm:text-3xl md:text-4xl">
+        <h1
+          id="intro-heading"
+          className="mt-3 text-2xl font-serif leading-tight sm:text-3xl md:text-4xl"
+        >
           {title}
         </h1>
         <p className="mt-4 text-base leading-7 sm:text-lg md:text-xl">
@@ -54,7 +58,7 @@ export default function Introduction({ title, content }) {
           src={Stamp}
           alt="A stamp that indicates Greystone Inn was founded in 1915"
           loading="lazy"
-          className="w-32 opacity-55 sm:w-56 md:w-[23rem] lg:w-[34rem] h-auto"
+          className="w-32 opacity-55 sm:w-56 md:w-92 lg:w-136 h-auto"
         />
       </div>
     </section>

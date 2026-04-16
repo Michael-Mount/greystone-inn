@@ -4,7 +4,7 @@ import ThreeImageGallery from "./components/features/galleries/ThreeImageGallery
 
 export default function Home() {
   return (
-    <div>
+    <main>
       <HeroVideo
         video="https://res.cloudinary.com/dnhvjwqak/video/upload/v1774915754/hompageHero_v2w2zz.mp4"
         poster="/images/poster/poster.png"
@@ -21,6 +21,6 @@ export default function Home() {
         image3="https://res.cloudinary.com/dnhvjwqak/image/upload/v1774911279/AccessibilityHero_djldip.jpg"
         alt3="An areial shot of the greystone bar on a vibrant green hill next to the clear waters of a lake"
       />
-    </div>
+    </main>
   );
 }
