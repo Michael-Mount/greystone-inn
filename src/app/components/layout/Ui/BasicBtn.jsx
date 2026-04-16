@@ -8,8 +8,8 @@ export default function BasicBtn({ bg = "main", title, link }) {
 
   const variantClasses =
     bg === "ghost"
-      ? "bg-white text-[main] hover:bg-[main] hover:text-[secondary] hover:border hover:border-[secondary]"
-      : "bg-[nain] text-[secondary] hover:bg-[secondary] hover:text-[main]";
+      ? "bg-white text-main hover:bg-main hover:text-secondary hover:border-secondary"
+      : "bg-transparent text-secondary border hover:bg-secondary hover:text-main";
 
   return (
     <div className={`${base} ${variantClasses}`}>

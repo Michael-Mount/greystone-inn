@@ -89,7 +89,7 @@ export default function Header({ isOpen, onOpen }) {
 
         <div className="hidden md:block">
           <BasicBtn
-            bg={showSolidBackground ? "white" : "blue"}
+            bg={showSolidBackground ? "main" : "ghost"}
             title="Reserve Now"
             link="https://s006006.officialbookings.com/?activeBookingEngine=KBE&propertyCode=S006006&skd-checkin=2026-03-17&skd-checkout=2026-03-18&skd-property-code=S006006"
           />

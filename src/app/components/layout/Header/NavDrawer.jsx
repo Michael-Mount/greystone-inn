@@ -180,7 +180,7 @@ export default function NavDrawer({ isOpen, onClose }) {
       id="site-drawer"
       ref={overlayRef}
       aria-hidden={!isOpen}
-      className="fixed inset-0 z-50 bg-[#003e52] text-[#ffffff]"
+      className="fixed inset-0 z-50 bg-main text-secondary"
     >
       <div className="flex h-full flex-col px-8 py-6 lg:px-12 lg:py-8">
         <div className="mb-10 flex items-center justify-between">
